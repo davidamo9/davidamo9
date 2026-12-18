@@ -83,7 +83,6 @@ Agentic chat with governed writes and audit trails; a hosted remote MCP server e
 
 | Project | What it is |
 |---|---|
-| [Atlas](https://github.com/davidamo9/atlas) | MCP server that indexes codebases via Tree-sitter AST and serves semantic context to coding agents, with 85-90% token reduction. |
 | [optics-framework](https://github.com/davidamo9/optics-framework-public) | Open-source no-code test automation on PyPI: Appium + computer vision + Delta robot arms + an agentic LLM layer. |
 | [Robotic telemanipulation](https://aungmyintoo.com/telemanipulation) | NUS MSc thesis: natural language → computer vision → robot action, end to end. |
 | [Real-time meeting intelligence](https://aungmyintoo.com/meeting-intelligence) | The live-meeting stack behind Salesbugle: an AI participant that presents, listens, and answers by name. |
